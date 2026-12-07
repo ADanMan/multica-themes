@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T02:31:37.362Z",
+  "generated_at": "2026-12-07T14:45:44.188Z",
   "themes": [
     {
       "id": "linen",
@@ -182,7 +182,7 @@
       },
       "screenshots": {
         "light": "screenshots/fatfish-deepsea/light-05ea7c8e6a8f.png",
-        "dark": "screenshots/fatfish-deepsea/dark-6494f2b35310.png"
+        "dark": "screenshots/fatfish-deepsea/dark-21a54bd7898e.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
@@ -254,6 +254,29 @@
         "dark": "screenshots/cobalt/dark-871187e62002.png"
       },
       "updated_at": "2026-11-22T05:47:21Z"
+    },
+    {
+      "id": "niltavi",
+      "name": "Niltavi",
+      "author": "YarinZ",
+      "repo": "yarin-zhang/multica-theme-niltavi",
+      "description": "Warm paper and forest ink with a niltava-blue accent, hairlines instead of shadows. Follows the Niltavi UI palette in light and dark.",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "package": {
+        "url": "https://github.com/yarin-zhang/multica-theme-niltavi/releases/download/v1.0.0/theme.zip",
+        "sha256": "f41e48ae04c9422b2ca65138fe76cfdb745e60dee971781832ad687449650c83",
+        "size": 42003
+      },
+      "screenshots": {
+        "light": "screenshots/niltavi/light-fb2b15b7e2fc.png",
+        "dark": "screenshots/niltavi/dark-82f1cec28bcd.png"
+      },
+      "updated_at": "2026-12-07T05:51:01Z"
     }
   ]
 }
