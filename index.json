@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T00:43:41.296Z",
+  "generated_at": "2026-12-09T12:44:21.189Z",
   "themes": [
     {
       "id": "linen",
@@ -20,8 +20,8 @@
         "size": 1099
       },
       "screenshots": {
-        "light": "screenshots/linen/light-389290688c59.png",
-        "dark": "screenshots/linen/dark-642703eb0054.png"
+        "light": "screenshots/linen/light-c5efb38a1861.png",
+        "dark": "screenshots/linen/dark-ca99e66eb061.png"
       },
       "updated_at": "2026-11-10T11:22:36Z"
     },
@@ -43,8 +43,8 @@
         "size": 2337
       },
       "screenshots": {
-        "light": "screenshots/flexoki/light-9df309b92891.png",
-        "dark": "screenshots/flexoki/dark-b4fe468e85d5.png"
+        "light": "screenshots/flexoki/light-d7ead296302d.png",
+        "dark": "screenshots/flexoki/dark-94a5fd0f6439.png"
       },
       "updated_at": "2026-11-10T16:12:09Z"
     },
@@ -158,8 +158,8 @@
         "size": 2460
       },
       "screenshots": {
-        "light": "screenshots/vitesse/light-a24235f39465.png",
-        "dark": "screenshots/vitesse/dark-7c15a8112791.png"
+        "light": "screenshots/vitesse/light-993abceb6c0d.png",
+        "dark": "screenshots/vitesse/dark-cf8d6e6cfd45.png"
       },
       "updated_at": "2026-11-17T14:46:07Z"
     },
@@ -182,7 +182,7 @@
       },
       "screenshots": {
         "light": "screenshots/fatfish-deepsea/light-8a129032c86d.png",
-        "dark": "screenshots/fatfish-deepsea/dark-288c769d10c9.png"
+        "dark": "screenshots/fatfish-deepsea/dark-f4eebc0c1386.png"
       },
       "updated_at": "2026-11-18T01:50:04Z"
     },
@@ -250,8 +250,8 @@
         "size": 1825
       },
       "screenshots": {
-        "light": "screenshots/cobalt/light-ea3de4c45d19.png",
-        "dark": "screenshots/cobalt/dark-df989973b3a9.png"
+        "light": "screenshots/cobalt/light-2e75854f9854.png",
+        "dark": "screenshots/cobalt/dark-375dfb52a2ae.png"
       },
       "updated_at": "2026-11-22T05:47:21Z"
     },
